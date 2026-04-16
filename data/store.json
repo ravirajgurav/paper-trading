@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "nextUserId": 2,
+    "nextOrderId": 4
+  },
+  "users": [
+    {
+      "user_id": 1,
+      "name": "raviraj",
+      "email": "raviraj1@gmail.com",
+      "password": "$2b$10$RMEVBb3GBsf3qcmgsWND7ehqFM28Qh.YabbrEvSZyldBwEoB6gHtC",
+      "virtual_cash": 965619.72,
+      "created_at": "2026-04-16T10:19:00.311Z"
+    }
+  ],
+  "portfolio": [
+    {
+      "user_id": 1,
+      "symbol": "INFY",
+      "quantity": 20,
+      "avg_buy_price": 1718.78
+    }
+  ],
+  "orders": [
+    {
+      "order_id": 1,
+      "user_id": 1,
+      "symbol": "INFY",
+      "order_type": "MARKET",
+      "side": "BUY",
+      "quantity": 20,
+      "price": 1718.78,
+      "total_amount": 34375.6,
+      "created_at": "2026-04-16T10:19:13.888Z"
+    },
+    {
+      "order_id": 2,
+      "user_id": 1,
+      "symbol": "HCLTECH",
+      "order_type": "MARKET",
+      "side": "BUY",
+      "quantity": 12,
+      "price": 1356.42,
+      "total_amount": 16277.04,
+      "created_at": "2026-04-16T10:19:27.586Z"
+    },
+    {
+      "order_id": 3,
+      "user_id": 1,
+      "symbol": "HCLTECH",
+      "order_type": "MARKET",
+      "side": "SELL",
+      "quantity": 12,
+      "price": 1356.03,
+      "total_amount": 16272.36,
+      "created_at": "2026-04-16T10:19:34.134Z"
+    }
+  ],
+  "tradePnl": [
+    {
+      "order_id": 3,
+      "user_id": 1,
+      "symbol": "HCLTECH",
+      "quantity": 12,
+      "avg_buy_price": 1356.42,
+      "sell_price": 1356.03,
+      "realized_pnl": -4.68,
+      "pnl_pct": -0.03,
+      "is_profit": 0,
+      "created_at": "2026-04-16T10:19:34.134Z"
+    }
+  ]
+}
